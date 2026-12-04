@@ -13,6 +13,6 @@ Software engineer from Novi Sad, Serbia. B.Sc. in Computer Engineering and Autom
 |---|---|---|
 | [Explorer (SOA)](https://github.com/StrahinjaPonjevic/soa-project) | Tourism platform built as microservices with an API gateway, messaging, sagas, tracing and monitoring | C# / .NET, Go, RabbitMQ, Neo4j, MongoDB, PostgreSQL, Docker, Prometheus, Grafana, Jaeger |
 | [isa-2025](https://github.com/sogli32/isa-2025) | YouTube-style video platform with JWT auth, streaming, rate limiting, popularity ranking and monitoring | Java / Spring Boot, Angular, PostgreSQL, Prometheus, Grafana |
-| [eBPF runtime instrumentation](https://github.com/sogli32/diplomski-ebpf) | Bachelor's thesis: automatic instrumentation of running services with eBPF | C, Linux, eBPF |
+| [eBPF runtime instrumentation](https://github.com/sogli32/diplomski-ebpf) | Bachelor's thesis: automatic instrumentation of running services with eBPF | Python, C (eBPF), Linux, Docker, Prometheus, Grafana |
 
 📫 igorognjen6@gmail.com
