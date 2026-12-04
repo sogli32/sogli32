@@ -2,10 +2,10 @@
 
 Software engineer from Novi Sad, Serbia. B.Sc. in Computer Engineering and Automation and currently a master's student (High Performance Computing) at the Faculty of Technical Sciences, University of Novi Sad.
 
-- 🛠️ Main stack: **C# / .NET**, ASP.NET, Entity Framework, PostgreSQL
-- 🧩 Also worked with: Go, Java / Spring Boot, Angular, React, Docker, RabbitMQ
-- 📈 Interested in: backend and distributed systems, observability, cloud and Linux internals (eBPF)
-- 🌱 Currently learning: Azure, Infrastructure as Code, AWS
+- Main stack: **C# / .NET**, ASP.NET, Entity Framework, PostgreSQL
+- Also worked with: Go, Java / Spring Boot, Angular, React, Docker, RabbitMQ
+- Interested in: backend and distributed systems, observability, cloud and Linux internals (eBPF)
+- Currently learning: Azure, Infrastructure as Code, AWS
 
 #### Featured projects
 
